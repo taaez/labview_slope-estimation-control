@@ -1,0 +1,15 @@
+# LabVIEW 개인 설정 및 장비 주소 (사용자별로 달라지는 파일)
+*.aliases
+*.lvlps
+
+# 빌드 산출물
+Builds/
+*.exe
+*.lvlibp
+*.lvbitx
+*.zip
+
+# 운영체제 임시 파일
+Thumbs.db
+Desktop.ini
+.DS_Store

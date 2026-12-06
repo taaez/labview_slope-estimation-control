@@ -1,0 +1,13 @@
+# LabVIEW 바이너리 파일은 줄바꿈 변환과 텍스트 병합을 하지 않는다
+*.vi binary
+*.vim binary
+*.vit binary
+*.ctl binary
+*.ctt binary
+*.lvlib binary
+*.lvclass binary
+*.llb binary
+
+# 이미지
+*.png binary
+*.gif binary
